@@ -1,0 +1,8 @@
+D:\USUARIOS\Aldo Machacuay\Desktop\T3\ProyectoT3\bin\Debug\ProyectoT3.exe.config
+D:\USUARIOS\Aldo Machacuay\Desktop\T3\ProyectoT3\bin\Debug\ProyectoT3.exe
+D:\USUARIOS\Aldo Machacuay\Desktop\T3\ProyectoT3\bin\Debug\ProyectoT3.pdb
+D:\USUARIOS\Aldo Machacuay\Desktop\T3\ProyectoT3\obj\Debug\ProyectoT3.csproj.AssemblyReference.cache
+D:\USUARIOS\Aldo Machacuay\Desktop\T3\ProyectoT3\obj\Debug\ProyectoT3.csproj.CoreCompileInputs.cache
+D:\USUARIOS\Aldo Machacuay\Desktop\T3\ProyectoT3\obj\Debug\ProyectoT3.exe
+D:\USUARIOS\Aldo Machacuay\Desktop\T3\ProyectoT3\obj\Debug\ProyectoT3.pdb
+D:\USUARIOS\Aldo Machacuay\Desktop\T3\ProyectoT3\obj\Debug\ProyectoT3.exe.config
