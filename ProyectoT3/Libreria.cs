@@ -8,8 +8,8 @@ namespace ProyectoT3
 {
     internal class Libreria
     {
-        private string[] nombres = new string[0];
-        private double[] precios = new double[0];
+         string[] nombres = new string[0];
+         double[] precios = new double[0];
 
         public void Registrar()
         {
